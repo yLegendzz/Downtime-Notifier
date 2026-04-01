@@ -139,7 +139,7 @@ Você pode usar variáveis dinâmicas nas mensagens:
 ## 📊 Casos de Uso
 
 * 🛠️ Monitorar bots importantes do servidor
-* 👮 Staff: saber quando membros entram/saem
+* 👮 Staff: saber quando membros ficam online/offline
 * 🤖 Monitoramento de uptime
 * 📡 Alertas automáticos para sistemas externos
 
