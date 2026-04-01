@@ -10,10 +10,10 @@
 
 <br/><br/>
 
-<a href="#">
+<a href="https://discord.com/api/oauth2/authorize?client_id=1464774239092605094&permissions=2416045120&scope=bot%20applications.commands">
   <img src="https://img.shields.io/badge/➕%20Adicionar%20ao%20Servidor-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
-<a href="#">
+<a href="https://discord.gg/jrACtjtSRX">
   <img src="https://img.shields.io/badge/💬%20Servidor%20de%20Suporte-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
